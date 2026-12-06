@@ -47,7 +47,7 @@ def main():
         print("Report saved successfully.")
     else:
         print("Invalid report. Please ensure all fields are filled correctly and urgency is one of Low, Medium, High, or Critical.")
-        return
+    
     
     print("\nAvailable Reports:")
     reports = get_reports()
@@ -95,12 +95,13 @@ def main():
             decision = input("Approve or Decline this report? ").strip().capitalize()
 
             if decision in ["Approve", "Decline"]:
+                new_status=  decision +"d"
                 success = update_report_status(report_id,decision + "d")
 
                 if success:
-                    print(f"Report succcesfully {decision.lower()}!")
+                    print(f"Report succesfully {new_status.lower()}!")
 
-                    if decision == "Approve":
+                    if new_status == "Approved":
                         if create_handoff(report_id):
                             print("Simulated handoff created successfully.")
                         else:
