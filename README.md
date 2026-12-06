@@ -22,7 +22,8 @@ A Python software engineering prototype for organizing disaster reports, suggest
 - Approval or decline workflow.
 - Approval guard that requires the report to be in the Reviewed state.
 - Simulated handoff record after approval.
-- Seven automated unit tests for report validation and urgency suggestions.
+- Seven automated unit tests, all passing, for report validation and urgency suggestions.
+
 
 ## How the System Works
 
